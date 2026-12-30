@@ -8,7 +8,7 @@ jobs:
     strategy:
       matrix:
         python: ['3.11', '3.12', '3.13', '3.14']
-        wred: ['0.14', '0.15']
+        wred: ['0.14', '0.15', '0.16']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

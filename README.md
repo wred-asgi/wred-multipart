@@ -5,14 +5,15 @@ When a file outgrows the remaining request budget, its contents move to a
 temporary file. Each disk write finishes before the next receive. Repeated
 names, binary contents, zero-byte files and wire order survive parsing.
 
-Python 3.11–3.14, asyncio, Wred 0.14–0.15. The package uses
+Python 3.11–3.14, asyncio, Wred 0.14–0.16. The package uses
 [python-multipart](https://github.com/Kludex/python-multipart) for incremental
 framing. Install with `python -m pip install wred-multipart`.
 
 ## Deployment note
 
-The 2026-12-29 dependency check found four advisories affecting Wred's
-`orjson` 3.13.0 dependency. No fixed version was listed. See the
+Use Wred 0.16 with `meteorjson` for new deployments. Wred 0.14 and 0.15
+still depend on `orjson`. A 2026-12-29 audit flagged four advisories for
+`orjson` 3.13.0. See the
 [decoder key handling](https://osv.dev/vulnerability/PYSEC-2026-4403),
 [memoryview handling](https://osv.dev/vulnerability/PYSEC-2026-4405),
 [number serialization](https://osv.dev/vulnerability/PYSEC-2026-4404) and

@@ -12,7 +12,7 @@ from wred import Request
 from ._files import FormData, Limits, MiB, UploadFile, _worker, close_files
 from ._parser import Decoder, MultipartError, Parts, boundary_for
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "FormData",
     "Limits",
